@@ -52,9 +52,12 @@ repozytorium, więc pracujemy na własnej kopii (forku).
 3. Dodaj katalog zgodnie ze strukturą opisaną poniżej.
 4. Otwórz pull request do gałęzi `master` tego repozytorium. Tytuł PR: `[group-N] NN_english_name`,
    np. `[group-1] 01_modules`.
-5. W opisie pull requesta uzupełnij szablon (dla materiałów ładuje się automatycznie), w tym
-   **oświadczenie autorów** (patrz niżej).
-   Pull request bez zaznaczonego oświadczenia nie zostanie włączony do repozytorium.
+5. W opisie pull requesta uzupełnij szablon (dla materiałów ładuje się automatycznie): przed utworzeniem PR
+   wpisz dane w polach tekstowych (zagadnienie, grupa, autorzy, środowisko kompilacji). Nie usuwaj wierszy
+   checklisty `- [ ]`. Po utworzeniu PR GitHub wyświetli je jako klikalne pola — zaznacz wtedy właściwe
+   pozycje, w tym **oświadczenie autorów** (patrz niżej). Pola opcjonalne możesz zostawić puste.
+   Pull request bez zaznaczonego oświadczenia nie zostanie włączony do repozytorium; po zaznaczeniu pól
+   kontrola uruchomi się ponownie automatycznie.
 6. Poprawki wprowadzaj kolejnymi commitami na tym samym branchu; pull request zaktualizuje się automatycznie.
 7. Do commitów nie trzeba używać prawdziwego imienia i nazwiska.
 8. Osoba, która nie chce korzystać z usług Microsoftu (w tym GitHuba), może poprosić koleżankę lub kolegę

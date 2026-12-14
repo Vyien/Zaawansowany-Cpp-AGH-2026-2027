@@ -3,7 +3,16 @@ Ten szablon dotyczy materiałów na zajęcia laboratoryjne. Jeśli dodajesz wpis
 project.md (instrukcja w projects/README.md).
 
 Tytuł PR: [group-N] NN_english_name, np. [group-1] 01_modules
-Nazwę angielską weź z tabeli w README.md. Poniższy szablon uzupełnij w całości.
+Nazwę angielską weź z tabeli w README.md. Uzupełnij wszystkie wymagane elementy szablonu.
+
+Jak wypełnić szablon:
+1. Przed utworzeniem PR uzupełnij pola tekstowe: zagadnienie, grupę, autorów i środowisko kompilacji.
+2. Nie usuwaj ani nie zamieniaj wierszy zaczynających się od "- [ ]" na opis tekstowy. Po utworzeniu PR GitHub
+   wyświetli je jako klikalne pola wyboru; zaznacz wtedy właściwe pozycje, w tym wszystkie wymagane oświadczenia.
+3. Pola oznaczone jako opcjonalne można pozostawić puste. Nie edytuj pliku .github/PULL_REQUEST_TEMPLATE.md —
+   jest on automatycznie kopiowany wyłącznie do opisu PR.
+
+Po zaznaczeniu pól kontrola PR uruchomi się ponownie automatycznie.
 -->
 
 ## Zagadnienie
