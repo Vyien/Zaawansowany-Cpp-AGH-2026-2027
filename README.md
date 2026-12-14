@@ -182,7 +182,7 @@ Oznaczenia [I] i [II] pochodzą z sylabusa.
 | 9 | Zakresy (`ranges`) | `09_ranges` | II | _brak, oczekuje na PR_ |
 | 10 | `std::expected` | `10_expected` | I | _brak, oczekuje na PR_ |
 | 11 | `std::variant` | `11_variant` | I | _brak, oczekuje na PR_ |
-| 12 | `std::bind` vs generyczne lambdy | `12_bind_vs_generic_lambdas` | II | [materiały gr 2](group-2/12_bind_vs_generic_lambdas/materialy/README.md) |
+| 12 | `std::bind` vs generyczne lambdy | `12_bind_vs_generic_lambdas` | II | [materiały gr 2](group-2/12_bind_vs_generic_lambdas/materialy/README.md), [materiały gr 3](group-3/12_bind_vs_generic_lambdas/materials.md) |
 | 13 | Kontenery i widoki | `13_containers_and_views` | II | _brak, oczekuje na PR_ |
 | 14 | Porównywanie | `14_comparison` | I | _brak, oczekuje na PR_ |
 | 15 | Biblioteka Boost | `15_boost` | II | _brak, oczekuje na PR_ |
