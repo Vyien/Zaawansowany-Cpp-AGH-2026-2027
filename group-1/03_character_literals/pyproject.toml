@@ -1,7 +1,7 @@
 [project]
 name = "lab"
 version = "0.1.0"
-description = "Materiały i ćwiczenia o literałach w C++: wbudowane, surowe i definiowane przez użytkownika."
+description = "Materiały, ćwiczenia i quiz o literałach w C++: wbudowane, surowe i definiowane przez użytkownika."
 readme = "README.md"
 authors = [
     { name = "Tomasz Idźkowski" },

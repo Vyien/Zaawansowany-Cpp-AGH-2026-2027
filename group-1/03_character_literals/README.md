@@ -1,6 +1,6 @@
 # Literały w C++
 
-Materiały i ćwiczenia o literałach w C++: wbudowane, surowe i definiowane przez użytkownika.
+Materiały, ćwiczenia i quiz o literałach w C++: wbudowane, surowe i definiowane przez użytkownika.
 
 ## Czym są literały?
 
@@ -25,6 +25,7 @@ Więcej w [`materialy/_start.ipynb`](materialy/_start.ipynb).
     [`ex4_color`](materialy/03_compile_time/ex4_color/), [`ex5_duration`](materialy/03_compile_time/ex5_duration/)
   - [`materialy/cmake/lab.cmake`](materialy/cmake/lab.cmake) — wspólne ustawienia CMake (C++20, GoogleTest)
 - [`zadania.md`](zadania.md) — lista ćwiczeń z linkami do treści i plików
+- [`quiz.md`](quiz.md) — 5 pytań ABCD z odpowiedziami i wyjaśnieniami
 - [`pyproject.toml`](pyproject.toml) — środowisko Pythona dla notebooków (zarządzane przez [uv](https://docs.astral.sh/uv/))
 
 ## Wymagania
