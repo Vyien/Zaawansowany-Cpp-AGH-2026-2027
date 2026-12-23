@@ -7,6 +7,7 @@ Laboratorium o mierzeniu i reprezentowaniu czasu w C++ z biblioteką std::chrono
 - `materialy/` — notebooki JupyterLab z materiałami i ćwiczeniami; zacznij od [`materialy/_start.ipynb`](materialy/_start.ipynb)
   - `materialy/cmake/lab.cmake` — wspólne ustawienia CMake (C++20, GoogleTest)
 - [`zadania.md`](zadania.md) — lista ćwiczeń z linkami do treści i plików
+- [`quiz.md`](quiz.md) — 5 pytań ABCD z odpowiedziami i wyjaśnieniami
 - `pyproject.toml` — środowisko Pythona dla notebooków (zarządzane przez [uv](https://docs.astral.sh/uv/))
 
 ## Jak zacząć
